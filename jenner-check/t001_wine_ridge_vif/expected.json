@@ -1,0 +1,20 @@
+{
+  "_captured_at": "2026-11-28T13:48:30.732439Z",
+  "_captured_run_id": "r_a77e2f33d8e84e2da87f50ac49ead4df",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: PROC CORR data=WORK.FINAL",
+    "NOTE: PROC PRINT completed: 23 observations printed, 19 variables",
+    "NOTE: PROC PRINT completed: 3 observations printed, 19 variables",
+    "NOTE: PROC PRINT completed: 5 observations printed, 19 variables"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}
