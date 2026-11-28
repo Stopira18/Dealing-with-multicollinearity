@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_wine_ridge_vif",
+  "source_file": "sas code.sas",
+  "source_blob_sha": "e9be6381938930d344d8dc1a1cc80be99b87b6f8",
+  "source_commit": "1ff93346c0f8eb111c92486cefe387f15fa6bf80",
+  "notes": "PROC CORR, PROC REG (VIF/TOL/COLLIN) and the three ridge-regression PROC REG runs from the original script; the PROC IMPORT of the xls file is replaced by a DATA step with 40 sample rows using the same column names."
+}
